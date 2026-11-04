@@ -1,4 +1,3 @@
-
 <?php
 
 namespace App\Services;
@@ -16,7 +15,12 @@ class TrimestreService
 
     public function getAll()
     {
-        return $this->trimestreRepository->all();
+        return $this->trimestreRepository->getAll();
+    }
+
+    public function getById(int $id)
+    {
+        return $this->trimestreRepository->getById($id);
     }
 
     public function getByVigencia(int $vigencia_id)

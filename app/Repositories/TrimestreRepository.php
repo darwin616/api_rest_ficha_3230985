@@ -1,8 +1,8 @@
-
 <?php
 
 namespace App\Repositories;
 
+use App\Interfaces\TrimestreInterface;
 use App\Models\Trimestre;
 
 class TrimestreRepository extends BaseRepository implements TrimestreInterface
